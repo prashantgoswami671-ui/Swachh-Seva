@@ -1,5 +1,13 @@
 # Swachh Seva website and prototype deployment
 
+## Published URLs
+
+- Public evidence repository: <https://github.com/prashantgoswami671-ui/Swachh-Seva>
+- Project website: <https://prashantgoswami671-ui.github.io/Swachh-Seva/>
+- Interactive prototype: <https://prashantgoswami671-ui.github.io/Swachh-Seva/prototype/>
+
+GitHub Pages deployment completed successfully. These URLs were checked on 3 December 2026. A later source update automatically starts a new Pages deployment.
+
 ## Contents
 
 - `index.html`, `styles.css`, `script.js` — responsive public project website.
@@ -9,15 +17,14 @@
 
 The website's application iframe loads `prototype/index.html` from the same published folder. Relative paths are used throughout; it requires no local absolute paths, API keys or secrets.
 
-## Publish through GitHub Pages
+## Deployment configuration
 
-1. Create a public GitHub repository for Swachh Seva and push the complete evidence tree, including this `10_Website` folder.
-2. In **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
-3. Ensure Actions are enabled for the repository. The included workflow uploads `10_Website` as the Pages artifact and deploys on a push to `main`.
-4. Open the Pages URL shown in repository settings. For `https://OWNER.github.io/REPOSITORY/`, the prototype is at `https://OWNER.github.io/REPOSITORY/prototype/`.
-5. Test the home page, navigation, four screenshots, role selector, iframe preview, prototype link and documents on desktop and a phone-sized viewport.
+1. In **Settings → Pages**, choose **GitHub Actions** as the build and deployment source.
+2. Ensure Actions are enabled for the repository. The root `.github/workflows/pages.yml` uploads `10_Website` as the Pages artifact and deploys on a push to `main`.
+3. Check the latest `Deploy Swachh Seva website` workflow run before publishing changes.
+4. Verify the home page, navigation, four screenshots, role selector, iframe preview, prototype link and documents on desktop and a phone-sized viewport. The currently deployed links are listed above.
 
-If the repository's default branch is not `main`, update the workflow's branch filter to match. Do not advertise a URL until GitHub Pages reports a successful deployment and the site has been opened and checked.
+If the repository's default branch is not `main`, update the workflow's branch filter to match. Do not advertise a changed deployment until GitHub Pages reports a successful deployment and the site has been opened and checked.
 
 ## Demo and privacy boundaries
 

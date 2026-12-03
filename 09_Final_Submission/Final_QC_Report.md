@@ -11,6 +11,11 @@
 - Prototype JavaScript syntax check (`node --check app.js`) passed. The supplied TEST_GUIDE records functional browser checks on fictional data, including registration, collection, buy-back, donation, complaint progression, settlement carry-forward, Sunday collection restriction and simulated localStorage write failure.
 - All eight required submission folders are present. The source register, photo guide and local prototype setup/test documentation are included.
 - Original project sources were copied into the package; the original workbook and prototype sources outside the package were not edited.
+- Public repository: https://github.com/prashantgoswami671-ui/Swachh-Seva.
+- Public website: https://prashantgoswami671-ui.github.io/Swachh-Seva/.
+- Public prototype: https://prashantgoswami671-ui.github.io/Swachh-Seva/prototype/.
+- The final proposal includes a dedicated repository-access page and a QR code generated from the confirmed public repository URL.
+- Website HTTP and GitHub Pages deployment results are recorded in `Link_Verification_Report.md`; local responsive/role/iframe checks are recorded in `Website_Test_Report.md`.
 
 ## Limitations that remain material
 

@@ -53,7 +53,11 @@ The supplied source set supports the phase order but not a reliable date for eac
 
 ## Application prototype
 
-Open the [`interactive prototype`](10_Website/prototype/index.html) from a local static server or visit the deployed website when its Pages status is confirmed. It is a demonstration using sample records and browser local storage—not live collection operations, real payments, production authentication, a production database or government integration. Do not enter real resident information.
+- **Public project website:** [https://prashantgoswami671-ui.github.io/Swachh-Seva/](https://prashantgoswami671-ui.github.io/Swachh-Seva/)
+- **Interactive prototype:** [launch the demo](https://prashantgoswami671-ui.github.io/Swachh-Seva/prototype/)
+- **Prototype source:** [`06_Digital_Platform/Prototype_Source/`](06_Digital_Platform/Prototype_Source/)
+
+The website and prototype URLs were verified after GitHub Pages deployment on 3 December 2026. The application is a demonstration using sample records and browser local storage—not live collection operations, real payments, production authentication, a production database or government integration. Do not enter real resident information.
 
 The current source navigation has **21 pages** (6 Citizen / 5 Collector / 4 RRC / 6 Coordinator). One supplied Phase 5 document reports 22; the discrepancy is disclosed rather than silently reconciled.
 

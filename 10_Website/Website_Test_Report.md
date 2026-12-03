@@ -14,4 +14,4 @@
 
 ## Scope limits
 
-These are local smoke tests, not exhaustive cross-browser, accessibility, security, performance or production tests. GitHub Pages had not yet been deployed at the time these checks were run. Prototype testing evidence for functional workflows is preserved in `04_Digital_Prototype/source/TEST_GUIDE.md`; the test guide itself states that records are fictional and the checks do not certify a production service.
+These are local smoke tests, not exhaustive cross-browser, accessibility, security, performance or production tests. Public GitHub Pages availability and link checks are recorded separately in `Link_Verification_Report.md`. Prototype testing evidence for functional workflows is preserved in `04_Digital_Prototype/source/TEST_GUIDE.md`; the test guide itself states that records are fictional and the checks do not certify a production service.
