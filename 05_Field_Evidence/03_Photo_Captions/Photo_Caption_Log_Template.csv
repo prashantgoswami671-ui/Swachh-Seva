@@ -1,0 +1,19 @@
+﻿photo_id,filename,capture_date_or_unknown,general_location,photographer,what_is_visible,direct_observation_or_reported,permission_consent_status,edits_redactions,proposed_caption,proposal_section,priority,status
+P01,P01_Main_Dumping_Site.jpg,,,,,,,,,Chapter 2 — Problem identification,"Essential if directly observed; otherwise label the condition as reported, not photographed.",Missing
+P02,P02_Mixed_Waste_Closeup.jpg,,,,,,,,,Chapter 2 — Problem identification,"High; evidence of visible mixing, not its prevalence.",Missing
+P03,P03_Roadside_or_Vacant_Land_Waste.jpg,,,,,,,,,Chapter 2 — Existing conditions,High if a real condition is documented.,Missing
+P04,P04_Waste_Near_Drain.jpg,,,,,,,,,Chapter 2 — Environmental context,Optional; photograph only if present.,Missing
+P05,P05_Waste_Burning_Safely_Observed.jpg,,,,,,,,,Chapter 2 — Reported/direct observation,Optional; never take a risk for evidence.,Missing
+P06,P06_Dumping_Site_Surroundings.jpg,,,,,,,,,Chapter 2 — Local context,High if site is verified.,Missing
+P07,P07_Household_Disposal_Practice.jpg,,,,,,,,,Chapter 2 — Current practices,Optional; consent required.,Missing
+P08,P08_Resident_Disposal_Route.jpg,,,,,,,,,Chapter 2 — Current practices,High if route burden is genuinely documented.,Missing
+P09,P09_Collection_Infrastructure.jpg,,,,,,,,,Chapter 3 — Existing system,Optional; status and date matter.,Missing
+P10,P10_Existing_Collection_Equipment.jpg,,,,,,,,,Chapter 3 — Existing system,Optional.,Missing
+P11,P11_Processing_Facility.jpg,,,,,,,,,Chapter 3 — Local opportunities,High-value optional evidence; written acceptance still required.,Missing
+P12,P12_Local_Recyclables_Buyer.jpg,,,,,,,,,Chapter 3 — Material markets,Optional; not proof of price or buyer commitment.,Missing
+P13,P13_Candidate_RRC_Site.jpg,,,,,,,,,Chapter 4/5 — Solution and RRC,Essential before any site investment; approval is not implied.,Missing
+P14,P14_Transport_Collection_Equipment.jpg,,,,,,,,,Chapter 5 — Operations,Optional.,Missing
+P15,P15_Community_Discussion.jpg,,,,,,,,,Chapter 9 — Community participation,Optional; never stage historical activity.,Missing
+P16,P16_Segregation_Demonstration.jpg,,,,,,,,,Chapter 9 — Community participation,Optional; future activities must be labelled future.,Missing
+P17,P17_Project_Team_Work.jpg,,,,,,,,,Project journey,Optional.,Missing
+P18,P18_Prototype_Development_Testing.jpg,,,,,,,,,Chapter 7 — Digital development,Optional; existing application screenshots already document the demo.,Missing

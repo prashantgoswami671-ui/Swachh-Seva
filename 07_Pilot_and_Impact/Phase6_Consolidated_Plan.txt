@@ -1,0 +1,1277 @@
+================================================================================
+SWACHH SEVA — PHASE 6: PILOT AND IMPACT PLAN (PHASES 6.2 TO 6.6)
+Consolidated Document
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+================================================================================
+
+CONTENTS
+  Phase 6.2 — Community Engagement and Participation Plan
+  Phase 6.3 — Pilot Implementation Plan
+  Phase 6.4 — Monitoring and Impact Measurement
+  Phase 6.5 — Risk Management and Corrective Action
+  Phase 6.6 — Evaluation, Scale-up and Final Documentation
+
+
+################################################################################
+PHASE 6.2 — COMMUNITY ENGAGEMENT AND PARTICIPATION PLAN
+################################################################################
+
+Status: Plan finalised; ready for documentation
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+Proposed pilot coverage: 100–150 households
+Purpose: Build awareness, encourage source segregation, secure voluntary household participation and establish long-term community cooperation.
+
+
+1. OBJECTIVES
+
+The community engagement programme will aim to:
+  1. Educate residents about the environmental and health consequences of open dumping and waste burning.
+  2. Develop the habit of separating household waste at source.
+  3. Explain how the Swachh Seva collection system will operate.
+  4. Encourage households to participate voluntarily and consistently.
+  5. Build cooperation between residents, local institutions, Panchayat representatives and the project team.
+  6. Establish a system of community feedback, recognition and accountability.
+
+
+2. COMMUNITY MOBILISATION STRUCTURE
+
+The project will use a joint awareness model, combining Anganwadi workers, youth-club volunteers and the Swachh Seva team.
+
+Participant | Proposed responsibility
+  - Anganwadi workers | Household-level awareness, segregation demonstrations and communication with women and families
+  - Youth-club volunteers | Community mobilisation, awareness campaigns, lane-level participation and event support
+  - Swachh Seva team | Training, educational material, household registration, collection information and supervision
+  - Project coordinator | Coordinate activities, maintain records, resolve concerns and monitor participation
+  - Mukhiya/Panchayat representatives | Facilitate local cooperation, community communication and possible logistical support
+  - Local sanitation worker | Share practical knowledge about existing waste-disposal problems and local conditions
+
+These are proposed responsibilities. Participation and formal cooperation must be obtained before implementation.
+
+
+3. AWARENESS AND EDUCATION PROGRAMME
+
+The programme will use simple, practical demonstrations rather than relying only on speeches or printed messages.
+
+A. Household awareness visits
+Joint teams of Anganwadi workers and youth volunteers will explain the problems of open dumping and burning, the purpose of Swachh Seva and the importance of household segregation.
+
+B. Practical segregation demonstrations
+Residents will be shown how to separate wet, dry, sanitary and special-care waste using everyday household examples.
+
+C. Community meetings and campaigns
+Short meetings, local announcements, posters and cleanliness-awareness activities will reinforce household visits.
+
+Four categories residents must understand
+
+Category | Examples | Basic instruction
+  - Wet waste | Food scraps, vegetable peels | Keep separate for organic processing
+  - Dry waste | Paper, cardboard, plastic, metals | Keep clean and separate where practical
+  - Sanitary waste | Used sanitary pads, diapers | Wrap and keep separate for safe handling
+  - Special-care waste | Batteries, bulbs, chemicals and similar items | Keep separate and follow specific safe-handling instructions
+
+The project must provide clear instructions for sanitary and special-care waste before collection begins, because their final handling destinations have not yet been confirmed.
+
+
+4. LANGUAGE AND COMMUNICATION STRATEGY
+
+The awareness programme will be multilingual.
+  - Hindi will serve as a common communication language.
+  - Bengali and other locally needed languages will be used where residents are more comfortable with them.
+  - Demonstrations and visual posters will support residents who have difficulty understanding written material.
+  - Communication should use simple, familiar examples rather than technical waste-management terminology.
+
+All major awareness messages should communicate the same instructions across languages.
+
+
+5. HOUSEHOLD ONBOARDING AND PARTICIPATION
+
+After awareness activities, interested households will be onboarded through the approved registration process.
+  1. Explain the service and its conditions.
+  2. Obtain household participation details.
+  3. Complete staff-assisted household registration.
+  4. Submit the record for coordinator approval.
+  5. Generate the Household ID and optional QR card after approval.
+  6. Explain the household's assigned collection cluster and schedule.
+  7. Demonstrate how to separate the four waste categories.
+  8. Explain the complaint and feedback process.
+
+Households will not need smartphones to participate. Ordinary household collection remains free and must not depend on buy-back, donations or participation in reward programmes.
+
+
+6. INCENTIVE AND RECOGNITION STRATEGY
+
+The project will adopt a combined approach: recognition, non-cash rewards and community-level recognition, subject to available funding and transparent rules.
+
+Level | Proposed incentive
+  - Household | Recognition for consistent segregation and cooperation
+  - Lane/neighbourhood | Recognition or modest community reward for sustained cleanliness
+  - Volunteers | Appreciation certificates or public acknowledgement
+  - Community | Recognition for measurable improvement and active participation
+
+Fairness rules
+  - Participation must remain voluntary.
+  - No household should be excluded from ordinary collection for not participating in reward activities.
+  - Buy-back payments must remain separate from incentives: households receive payment only for accepted materials actually purchased.
+  - Rewards should not be based only on the number of reports or registrations.
+  - Recognition should consider consistency, verified cleanliness, improvement over baseline and community cooperation.
+  - Any cash or non-cash reward must have an approved budget and clearly published eligibility rules.
+
+
+7. COMMUNICATION AND GRIEVANCE MECHANISM
+
+Residents will be able to communicate with the project through:
+  - Direct contact with the project coordinator.
+  - Phone calls and WhatsApp.
+  - In-person communication with collectors.
+  - Community meetings and awareness activities.
+  - The digital community reporting feature, when operational.
+
+Complaints should be recorded with date, location, issue, responsible person and resolution status. Residents should receive a response and an explanation when an issue cannot be resolved immediately.
+
+
+8. PROPOSED ENGAGEMENT SEQUENCE
+
+Stage | Activity | Expected output
+  1 | Approach Mukhiya and local sanitation worker | Local coordination and feedback
+  2 | Contact Anganwadi workers and youth clubs | Potential awareness team
+  3 | Prepare multilingual material and demonstrations | Standardised educational content
+  4 | Conduct household awareness visits | Residents informed about the system
+  5 | Demonstrate segregation | Improved understanding of waste categories
+  6 | Register and onboard households | Approved household records
+  7 | Begin collection after readiness approval | Household participation
+  8 | Continue feedback and recognition | Sustained cooperation
+
+This is a proposed sequence, not a claim that these activities have already taken place.
+
+
+9. MONITORING COMMUNITY PARTICIPATION
+
+The coordinator will maintain a simple participation register and review the following indicators:
+
+Indicator | What it measures
+  - Households reached | Number of households receiving awareness
+  - Households registered | Approved household registrations
+  - Participation rate | Active households compared with enrolled households
+  - Segregation compliance | Households consistently separating waste
+  - Awareness activities | Visits, demonstrations and meetings conducted
+  - Complaints | Number received and resolved
+  - Volunteer participation | Active Anganwadi and youth-club volunteers
+  - Community improvement | Verified reduction in dumping and burning at monitored locations
+
+Baseline figures should be recorded before the pilot so that improvement can be assessed fairly.
+
+
+10. RISKS AND MITIGATION
+
+Potential problem | Proposed response
+  - Residents initially refuse participation | Repeat demonstrations and explain practical benefits
+  - Poor segregation | Household-level guidance and feedback
+  - Volunteer participation declines | Maintain a manageable roster and recognise contributions
+  - Confusion about collection schedules | Distribute clear multilingual schedules
+  - Reward disputes | Publish transparent criteria and maintain records
+  - Complaints remain unresolved | Assign responsibility and review pending cases
+  - Residents expect payment for all waste | Clearly explain the difference between free collection, buy-back and donation
+
+
+11. EXPECTED OUTCOMES
+
+By the end of the proposed pilot, Swachh Seva aims to achieve:
+  - Greater awareness of the consequences of open dumping and burning.
+  - Better understanding of household waste segregation.
+  - Voluntary participation by the enrolled households.
+  - Cooperation from local community groups and institutions.
+  - A functioning household communication and complaint mechanism.
+  - Early evidence of improved waste-disposal behaviour.
+  - A foundation for expanding to other Gram Panchayats if the pilot is successful.
+
+These are intended outcomes, not guaranteed results.
+
+
+PHASE 6.2 CLOSURE STATEMENT
+
+Phase 6.2 establishes a community engagement model based on joint household awareness visits by Anganwadi workers and youth-club volunteers, multilingual education, practical segregation demonstrations, voluntary household onboarding, and a combination of household and community-level recognition.
+
+The approach is designed to build trust and long-term participation rather than relying solely on financial incentives. Actual implementation will depend on securing local cooperation, preparing educational materials, confirming the volunteer team and arranging the required resources.
+
+Phase 6.2 — Complete at planning level.
+Next: Phase 6.3 — Pilot Implementation Plan. This will turn the readiness conditions and engagement strategy into a practical operating sequence: who does what, in which order, with which resources, and how the 4–6 week pilot will be supervised.
+
+
+################################################################################
+PHASE 6.3 — PILOT IMPLEMENTATION PLAN
+################################################################################
+
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+Proposed coverage: 100–150 households
+Proposed duration: 4–6 weeks
+Implementation model: Free alternate-day household collection, separate buy-back and donation activities, and centralised coordination.
+
+The purpose of Phase 6.3 is to convert the approved solution design, readiness assessment and community engagement plan into a practical sequence for running the first pilot.
+
+The pilot is still proposed. This plan does not mean that permissions, facilities, staff or funding have already been secured.
+
+
+1. PILOT IMPLEMENTATION OBJECTIVES
+
+The pilot should test whether Swachh Seva can:
+  1. Collect ordinary household waste regularly and reliably.
+  2. Encourage households to segregate waste into four categories.
+  3. Transport and deliver each waste stream through an appropriate channel.
+  4. Operate buy-back and donation activities separately from ordinary collection.
+  5. Maintain reliable household, collection, inventory and financial records.
+  6. Respond to community complaints and operational problems.
+  7. Measure participation, cleanliness improvements, operating costs and service reliability.
+
+The pilot should prioritise operational learning and safety rather than rapid expansion.
+
+
+2. IMPLEMENTATION STRUCTURE AND RESPONSIBILITIES
+
+The proposed pilot team consists of seven people.
+
+Role | Number | Main responsibility
+  - Project coordinator | 1 | Overall supervision, household communication, route planning, records and complaints
+  - Waste collectors | 3 | Household collection, segregation guidance and buy-back/donation collection
+  - Driver | 1 | Cargo vehicle operation and transportation of collected waste
+  - Experienced RRC operator | 1 | Resource Recovery Centre operations, sorting supervision and inventory
+  - RRC trainee | 1 | Support sorting, inventory, donation inspection and daily operations
+
+The coordinator will prepare the daily work plan and allocate responsibilities. The experienced RRC operator will guide technical handling and sorting activities.
+
+Anganwadi workers and youth-club volunteers will support awareness and mobilisation if they agree to participate. They are not included in the seven-person operational staffing requirement.
+
+
+3. PRE-LAUNCH IMPLEMENTATION SEQUENCE
+
+Before collecting waste from households, the project must complete the following steps.
+
+  1. Confirm local permission and cooperation
+     - Obtain approval for the proposed pilot from the relevant Panchayat authorities.
+     - Identify the authority responsible for the proposed RRC land.
+     - Obtain written permission before using any government-owned plot.
+     - Seek cooperation from the local sanitation worker and community representatives.
+
+  2. Confirm waste destinations
+     - Visit and verify the Kapasara/Kapasada processing facility.
+     - Confirm whether it accepts waste from Siwalibari South and its accepted waste categories.
+     - Contact the local dry-waste purchasing centre and verify accepted materials, grades, rates and payment arrangements.
+     - Confirm authorised destinations for residual, sanitary and special-care waste.
+
+     CRITICAL LAUNCH CONDITION: No waste stream should be collected without a confirmed safe destination and an agreed handling procedure.
+
+  3. Arrange transport and equipment
+     - Confirm a suitable cargo vehicle and driver arrangement.
+     - Arrange handcarts for narrow residential lanes.
+     - Identify secure handcart storage points near collection areas.
+     - Identify road-accessible rendezvous points for transferring collected waste to the vehicle.
+     - Arrange weighing scales, containers, sacks, PPE, cleaning equipment and record-keeping materials.
+
+  4. Prepare the RRC
+     - Secure site permission and prepare the selected site.
+     - Establish separate areas for buy-back inventory, donations, dry-waste sorting/storage and office records.
+     - Arrange basic shelter, electricity, water and security as required.
+     - Establish a system for recording incoming materials and outgoing dispatches.
+
+  5. Recruit and train the team
+     - Confirm all seven proposed operational positions.
+     - Train collectors in household interaction, segregation and safe handling.
+     - Train the driver in agreed routes and waste-transfer procedures.
+     - Train RRC staff in sorting, storage, weighing, inventory and donation inspection.
+     - Train the coordinator in record management, complaints and daily supervision.
+
+  6. Prepare households and routes
+     - Conduct awareness visits and demonstrations.
+     - Register and approve participating households.
+     - Assign households to collection clusters.
+     - Prepare the route map and vehicle rendezvous points.
+     - Distribute the collection schedule and explain the complaint process.
+
+
+4. HOUSEHOLD COLLECTION AND TRANSPORT OPERATIONS
+
+4.1 Collection schedule
+The pilot will use the approved alternate-day schedule.
+
+Day | Cluster A | Cluster B
+  - Monday | Collection | —
+  - Tuesday | — | Collection
+  - Wednesday | Collection | —
+  - Thursday | — | Collection
+  - Friday | Collection | —
+  - Saturday | — | Collection
+  - Sunday | No routine ordinary collection | No routine ordinary collection
+
+The coordinator will assign the households to their respective clusters and provide collectors with daily household lists.
+
+4.2 Collection procedure
+For each household visit:
+  1. The collector identifies the household using the route list or Household ID.
+  2. The collector receives the separated ordinary waste.
+  3. The collector checks whether waste has been separated appropriately and provides guidance when necessary.
+  4. The visit outcome is recorded: Collected / No waste available / Household unavailable / Collection missed.
+  5. The collector moves to the next household.
+
+Ordinary household waste will not be weighed separately for each household. Collection records will capture service delivery, not invented household-level waste quantities.
+
+4.3 Hybrid transport model
+The pilot will combine handcarts and a cargo vehicle.
+  - Collectors use handcarts to move through narrow residential lanes.
+  - Collected waste is transferred at designated road-accessible rendezvous points.
+  - The driver transports the waste using the cargo vehicle.
+  - Collectors commute independently and take handcarts from designated local storage points.
+  - Handcarts and rendezvous points will be arranged by the project/Panchayat, subject to local permission.
+
+The cargo vehicle is for waste transportation, not for transporting workers unless it is legally approved and suitably equipped for passengers.
+
+
+5. WASTE HANDLING AND DESTINATION PROCEDURE
+
+Each waste stream must follow a separate operating procedure.
+
+Waste category | Proposed handling | Destination
+  - Wet waste | Direct transfer without routine storage at the RRC | Confirmed organic processing facility
+  - Dry waste | Sorting and temporary storage at RRC | Suitable verified recyclers
+  - Residual waste | Separate collection and controlled handling | Authorised disposal facility
+  - Sanitary waste | Separate and safe handling | Confirmed appropriate channel
+  - Special-care waste | Keep separate; do not mix with ordinary waste | Confirmed appropriate channel
+
+The Kapasara/Kapasada facility and the local dry-waste purchasing centre are potential destinations based on local information. Their acceptance arrangements must be verified before launch.
+
+
+6. BUY-BACK AND DONATION OPERATIONS
+
+These activities will remain separate from ordinary free waste collection.
+
+6.1 Buy-back operations
+Initially accepted categories are proposed to include newspapers, accepted plastics, iron and other metals. Cardboard and additional materials may be included after buyer acceptance and operating terms are verified.
+
+Procedure:
+  1. Coordinator confirms the material categories and rates.
+  2. The collector follows the separate buy-back route on Thursday and Sunday.
+  3. The collector records material type and actual weight.
+  4. The platform calculates the household's accrued value.
+  5. Materials are transported to the RRC and entered into inventory.
+  6. The RRC operator checks material quality and records accepted inventory.
+  7. Materials are sold to the verified buyer.
+  8. The coordinator records the sale and verifies available funds.
+  9. Household settlement is reviewed monthly and recorded after payment.
+
+Collectors must not change material rates or independently promise payment amounts. The system must distinguish accrued value from actual settlement.
+
+6.2 Donation operations
+Initial donation categories may include usable clothes, books and school supplies, utensils and household items.
+
+Procedure:
+  1. Household expresses interest in donating.
+  2. Collector records the proposed donation.
+  3. Material is brought to the RRC.
+  4. RRC operator inspects it and records accept, reject or hold.
+  5. Accepted items enter donation inventory.
+  6. Coordinator identifies an appropriate verified recipient organisation.
+  7. Distribution is recorded with recipient, date, item and quantity.
+
+No donation partner should be treated as confirmed until a genuine agreement or acceptance arrangement exists.
+
+
+7. DAILY OPERATING ROUTINE
+
+The following is a proposed routine. Exact working hours should be decided after route testing and staff consultation.
+
+Operational period | Main activity
+  - Before collection | Team attendance, route briefing and equipment checks
+  - Collection period | Household visits and waste collection
+  - Transfer period | Handcart-to-vehicle transfer at rendezvous points
+  - Transportation | Delivery to the relevant confirmed destinations
+  - RRC operations | Sorting, inventory, donation inspection and dispatch preparation
+  - End of day | Records, complaints, equipment cleaning and safety checks
+
+The coordinator should review daily collection completion, missed households, vehicle movements and unresolved problems.
+
+
+8. PROPOSED 4–6 WEEK PILOT TIMELINE
+
+  1. Week 1 — Controlled commencement
+     - Begin collection with the approved enrolled households.
+     - Monitor routes, timing and handcart movement.
+     - Check waste-transfer arrangements.
+     - Record segregation problems and missed visits.
+     - Correct immediate operational difficulties.
+
+  2. Week 2 — Stabilisation
+     - Continue the alternate-day collection schedule.
+     - Repeat household guidance where segregation is poor.
+     - Review vehicle and processing-facility coordination.
+     - Check staffing, workload and equipment requirements.
+
+  3. Weeks 3–4 — Routine operations
+     - Continue regular collection.
+     - Operate buy-back and donation activities only after their respective arrangements are confirmed.
+     - Review household participation and complaints.
+     - Record operating costs and revenue.
+     - Monitor visible dumping and burning locations.
+
+  4. Weeks 5–6 — Evaluation and corrective action (if required)
+     - Continue operations and address remaining problems.
+     - Compare participation and cleanliness indicators with baseline observations.
+     - Review financial performance and operational capacity.
+     - Collect feedback from households and the local team.
+     - Prepare the pilot evaluation and scale-up recommendation.
+
+Weeks 5–6 are optional within the proposed 4–6 week pilot duration.
+
+
+9. PILOT MONITORING AND REPORTING
+
+The coordinator will maintain daily records and prepare a weekly review.
+
+Area | Indicators
+  - Household coverage | Enrolled and active households
+  - Collection performance | Visits completed, missed visits and collection reliability
+  - Segregation | Households following segregation instructions
+  - Waste handling | Quantity received by stream and verified destination
+  - Buy-back | Material purchased, weight, accrued household value and settlements
+  - Donations | Offers, accepted items and verified distributions
+  - Community participation | Awareness visits, volunteer activity and complaints
+  - Finance | Actual monthly expenditure, earned revenue and funding gap
+  - Safety | Accidents, injuries, unsafe handling and corrective actions
+
+The pilot should distinguish actual measurements from estimates. If a figure is unavailable, it should be recorded as unavailable rather than guessed.
+
+
+10. RISK MANAGEMENT DURING IMPLEMENTATION
+
+Risk | Mitigation
+  - Processing facility refuses incoming waste | Confirm acceptance before launch and maintain an agreed alternative
+  - Vehicle unavailable | Arrange a backup transport agreement
+  - Handcart storage is insecure | Select secure, locally accessible storage points
+  - Poor household segregation | Repeat demonstrations and provide direct feedback
+  - Workers face unsafe waste | PPE, safe handling training and exclusion of unsuitable materials
+  - RRC site permission is delayed | Do not use the site until permission is secured
+  - Buy-back buyer changes rates | Coordinator reviews and updates rates with effective dates
+  - Donation partner unavailable | Store accepted items safely only for a limited, defined period or pause new donations
+  - Financial resources become insufficient | Monitor cash flow and pause expansion before compromising essential operations
+  - Complaints accumulate | Assign responsibility and review pending cases weekly
+
+
+11. CONDITIONS FOR SUCCESSFUL PILOT COMPLETION
+
+The pilot should not be judged successful merely because waste collection has started. It should be assessed against practical performance.
+
+Proposed completion criteria:
+  - The collection schedule is followed consistently.
+  - Households receive reliable collection service.
+  - Waste streams reach their confirmed destinations.
+  - The team can operate safely.
+  - Records are sufficiently complete to evaluate performance.
+  - Buy-back and donation transactions are properly accounted for.
+  - Community complaints are recorded and addressed.
+  - Actual costs and revenue are documented.
+  - The project has enough evidence to decide whether expansion is feasible.
+
+A pilot may also produce useful results if it identifies serious problems. Discovering that a route, facility or financial arrangement is not workable is valuable evidence for improving the proposal.
+
+
+12. FINAL LAUNCH-READINESS CHECKLIST (0/14 completed)
+
+  [ ] Panchayat cooperation and required permissions obtained
+  [ ] RRC site ownership and use permission confirmed
+  [ ] Wet-waste processing facility acceptance confirmed
+  [ ] Dry-waste buyer and material acceptance confirmed
+  [ ] Residual, sanitary and special-care destinations confirmed
+  [ ] Cargo vehicle and driver arrangement secured
+  [ ] Handcarts and secure storage points arranged
+  [ ] RRC basic facilities and equipment ready
+  [ ] Seven operational positions filled and trained
+  [ ] PPE and safe-handling procedures in place
+  [ ] Household awareness and registration completed
+  [ ] Routes, clusters and rendezvous points finalised
+  [ ] Operating funds and buy-back working capital available
+  [ ] Complaint and record-keeping systems ready
+
+Use this as a planning tracker. A checked item represents your assessment, not independently verified evidence.
+
+
+PHASE 6.3 — PLAN DRAFTED
+
+Phase 6.3 conclusion: The proposed pilot will begin with controlled household collection, use a hybrid handcart-and-cargo-vehicle model, maintain separate ordinary collection, buy-back and donation operations, and undergo weekly monitoring. The 4–6 week period will provide evidence about operational reliability, community participation, financial requirements and the feasibility of future expansion.
+
+The next phase is 6.4 — Monitoring and Impact Measurement, where we will define the baseline, indicators, measurement methods and evidence needed to demonstrate whether the pilot creates measurable improvements.
+
+
+################################################################################
+PHASE 6.4 — MONITORING AND IMPACT MEASUREMENT
+################################################################################
+
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+Proposed pilot coverage: 100–150 households
+Proposed duration: 4–6 weeks
+
+Phase 6.4 establishes how Swachh Seva will measure its performance and determine whether the pilot creates meaningful improvements in waste management, household behaviour, community cleanliness and operational sustainability.
+
+The central principle is simple: measure actual results, compare them with the starting situation, and distinguish verified outcomes from estimates.
+
+
+1. OBJECTIVES OF MONITORING AND IMPACT MEASUREMENT
+
+The monitoring framework will assess six areas:
+  1. Household participation: Are residents joining and using the service regularly?
+  2. Waste management: Is waste being collected, segregated and delivered through appropriate channels?
+  3. Environmental improvement: Are open dumping and waste burning reducing?
+  4. Community engagement: Are residents and local institutions cooperating?
+  5. Operational performance: Is the collection and transportation system reliable?
+  6. Financial sustainability: Are actual operating costs and revenues being recorded and understood?
+
+Monitoring will take place throughout the pilot rather than only at its conclusion.
+
+
+2. ESTABLISHING THE BASELINE
+
+A baseline is the starting condition against which future changes will be compared.
+
+Before the pilot begins, the project should document the existing situation in Siwalibari South using available local knowledge and limited observations.
+
+Baseline area | Information to record | Current understanding
+  - Household waste collection | Availability of regular collection | No regular household collection system reported
+  - Disposal practices | Where households dispose of waste | Nearby open land, roadsides, vacant plots and drains
+  - Waste burning | Whether waste is burned | Burning reported in some locations
+  - Accumulation | Places where waste accumulates | Local dumping and accumulation reported
+  - Panchayat intervention | Existing cleaning arrangements | Occasional JCB-based cleaning reported
+  - Household awareness | Understanding of segregation and disposal impacts | Awareness considered limited
+  - Existing facilities | Waste processing and recycling options | Potential facilities identified, acceptance still to be verified
+
+These are preliminary baseline descriptions based on local information. They are not a completed household survey or independently verified measurements.
+
+Recommended baseline exercise
+Before launch, the coordinator should:
+  - Identify a small number of commonly used dumping and accumulation locations.
+  - Record their location and visible condition.
+  - Take photographs from consistent viewpoints, where appropriate.
+  - Record whether waste burning is observed or reported.
+  - Record the number of households enrolled before collection begins.
+  - Note existing collection arrangements, if any, in the pilot area.
+
+The same locations and indicators should be reviewed during and after the pilot.
+
+
+3. KEY PERFORMANCE INDICATORS (KPIs)
+
+The project will use measurable indicators to evaluate its progress.
+
+A. Household participation indicators
+Indicator | Measurement method | Frequency
+  - Households enrolled | Approved household registrations | Weekly
+  - Active households | Households receiving or using the service during the review period | Weekly
+  - Household participation rate | Active households ÷ enrolled households × 100 | Weekly
+  - Awareness coverage | Number of households reached through awareness visits | Weekly
+  - Segregation compliance | Households following the four-category separation instructions | Weekly sample review
+
+Illustrative example: If 100 households are enrolled and 80 are actively participating, the participation rate is 80%.
+
+B. Waste management indicators
+Indicator | Measurement method | Frequency
+  - Collection completion | Completed household visits compared with scheduled visits | Daily/weekly
+  - Waste collected | Actual measured weight by waste stream at the appropriate transfer or processing point | Daily
+  - Wet waste delivered | Verified quantity received by the processing facility | Each delivery
+  - Dry waste recovered | Quantity sorted and accepted for recycling | Each dispatch
+  - Residual waste | Actual quantity sent to the authorised disposal destination | Each delivery
+  - Buy-back material | Material-wise weight and transaction records | Each transaction
+  - Donations | Items accepted and distributed | Each transaction
+
+Ordinary waste must not be assigned estimated weights for individual households. The project should use actual measurements at suitable collection, transfer or destination points.
+
+C. Environmental indicators
+Indicator | Measurement method | Frequency
+  - Open dumping locations | Number and condition of monitored locations | Baseline, weekly and final
+  - Waste accumulation | Visual assessment and photographs | Weekly
+  - Waste burning | Verified incidents observed or reported | Continuous recording; weekly review
+  - Cleanliness improvement | Comparison of fixed locations over time | Baseline and final
+  - Drain blockage caused by waste | Observations at selected locations | Weekly
+
+The project should not claim that all dumping or burning has stopped based on a few improved locations. The geographical coverage of observations must be stated.
+
+D. Operational indicators
+Indicator | Measurement method | Frequency
+  - Collection reliability | Completed scheduled collection days | Weekly
+  - Missed collections | Recorded missed visits and reasons | Daily
+  - Vehicle reliability | Planned and completed transport trips | Daily
+  - Worker attendance | Attendance register | Daily
+  - Equipment availability | Functional handcarts, vehicle and safety equipment | Daily
+  - Complaints | Number received, pending and resolved | Weekly
+  - Safety incidents | Accident and injury records | Immediately and weekly
+
+E. Financial indicators
+Indicator | Measurement method | Frequency
+  - Actual operating expenditure | Expense register and supporting records | Monthly
+  - Earned revenue | Verified buyer sales and other earned income | Monthly
+  - Buy-back payments | Household-wise accrued and settled amounts | Monthly
+  - Donation expenses | Transport, handling and distribution costs | Monthly
+  - Funding gap | Actual operating expenditure minus earned revenue | Monthly
+  - Cash availability | Available operating funds and working capital | Weekly
+
+The Phase 4 financial model provides planning estimates. Phase 6.4 should compare those estimates with actual pilot expenditure and revenue rather than treating the estimates as actual performance.
+
+
+4. HOW IMPACT WILL BE MEASURED
+
+Impact measurement should compare the baseline situation with conditions observed during and after the pilot.
+
+Impact measurement framework
+  BEFORE — Baseline: Existing disposal practices, awareness, cleanliness and service availability.
+  DURING — Monitoring: Collection, participation, segregation, complaints and operating performance.
+  AFTER — Comparison and evaluation: Changes in household behaviour, waste handling, cleanliness, service reliability and financial performance.
+
+For example:
+  - If open dumping was common at a monitored location before the pilot but is less visible after implementation, the project can report an observed improvement at that location.
+  - If more households consistently separate waste, the project can report improved segregation among the households assessed.
+  - If waste is delivered to verified processing facilities, the project can report the actual quantity delivered.
+  - If collection is missed frequently, this should be reported as an operational weakness requiring correction.
+
+The project should avoid claiming that the pilot alone caused every observed improvement. Other local activities or seasonal changes may also influence results.
+
+
+5. HOUSEHOLD PARTICIPATION AND SEGREGATION ASSESSMENT
+
+The coordinator should conduct short, periodic household checks.
+
+A simple assessment can classify observed household practices as follows:
+
+Assessment category | Meaning
+  - Consistent segregation | Household regularly separates the required categories
+  - Partial segregation | Household separates some categories but mixes others
+  - No segregation | Household generally mixes waste
+  - Not assessed | Household could not be checked
+
+This classification is more useful than recording only whether a household has registered.
+
+The assessment should be supportive rather than punitive. Its purpose is to identify where additional awareness or assistance is required.
+
+
+6. COMMUNITY CLEANLINESS MONITORING
+
+A fixed-location monitoring system will be used to assess environmental changes.
+
+Proposed method
+  1. Select a manageable number of known dumping or accumulation locations.
+  2. Record their location and baseline condition.
+  3. Take photographs from consistent viewpoints where feasible.
+  4. Review the same locations every week.
+  5. Record new dumping, accumulation, burning or visible improvement.
+  6. Compare the final observations with the baseline.
+
+The project should maintain a distinction between:
+  - Locations directly monitored by the project.
+  - Locations reported by residents.
+  - Locations independently verified by the coordinator.
+
+This prevents unverified community reports from being presented as confirmed environmental outcomes.
+
+
+7. DATA COLLECTION AND RECORD MANAGEMENT
+
+The project will use the proposed digital platform alongside simple operational records.
+
+Record | Responsible person | Purpose
+  - Household registration records | Coordinator | Track approved households
+  - Daily collection records | Collectors | Track completed and missed visits
+  - Waste measurement records | RRC operator | Record actual quantities
+  - Dispatch and delivery records | Coordinator/RRC operator | Verify destination and quantity
+  - Buy-back records | Collector and coordinator | Track material weight and household value
+  - Donation records | RRC operator/coordinator | Track inspection and distribution
+  - Complaint records | Coordinator | Track issues and resolution
+  - Expense and revenue records | Coordinator | Monitor financial performance
+  - Safety records | Coordinator | Document incidents and corrective actions
+
+The digital prototype can demonstrate these workflows, but its current local-storage design is not a production-grade central database. During an actual pilot, records should be backed up and protected through an agreed procedure.
+
+
+8. MONITORING AND REVIEW SCHEDULE
+
+Review period | Main activity | Responsibility
+  - Before launch | Baseline documentation and household enrolment | Coordinator
+  - Daily | Collection, waste handling, attendance and incident records | Collectors, driver and RRC staff
+  - Weekly | Participation, cleanliness, complaints and operational review | Coordinator
+  - Monthly | Financial review, buy-back settlement and revenue verification | Coordinator
+  - End of pilot | Baseline comparison and overall performance assessment | Project coordinator and project leadership
+
+A short weekly review should identify:
+  - What worked?
+  - What failed?
+  - What caused the problem?
+  - What corrective action is required?
+  - Who is responsible?
+  - When will the issue be reviewed again?
+
+
+9. IMPACT TARGETS AND PROPOSED BENCHMARKS
+
+Targets should be realistic and should not be presented as achieved results. The following are suggested initial pilot benchmarks for discussion and later approval.
+
+Area | Suggested benchmark
+  - Household enrolment | Work towards the proposed 100–150 households
+  - Collection reliability | At least 90% of scheduled household visits completed
+  - Household segregation | At least 70% of assessed active households consistently segregating by the end of the pilot
+  - Record completeness | At least 95% of required daily operational records completed
+  - Waste destination verification | 100% of recorded dispatches supported by destination/receipt records
+  - Complaint handling | All complaints recorded and assigned; aim to resolve at least 90% within the agreed response period
+  - Safety | No avoidable serious safety incident; all incidents recorded and reviewed
+
+These are proposed management targets, not evidence-based forecasts. The project should review their practicality after the first week and revise them only with documented reasons.
+
+
+10. REPORTING THE PILOT'S RESULTS
+
+At the end of the pilot, Swachh Seva should prepare a concise impact report containing:
+  1. Pilot location, duration and household coverage.
+  2. Baseline situation and data limitations.
+  3. Number of households enrolled and actively participating.
+  4. Collection reliability and missed-collection information.
+  5. Quantities of waste collected and delivered through verified channels.
+  6. Changes in household segregation practices.
+  7. Changes observed at monitored dumping and accumulation locations.
+  8. Community participation and complaint records.
+  9. Actual operating expenditure and earned revenue.
+  10. Operational problems and corrective actions.
+  11. Lessons learned and recommendations for expansion.
+
+The report should use photographs, records, tables and verified delivery evidence wherever available.
+
+
+11. IMPORTANT LIMITATIONS
+
+The project must be transparent about what its pilot can and cannot establish.
+  - A 4–6 week pilot cannot prove long-term behavioural change.
+  - A limited number of monitored locations cannot establish that the entire Gram Panchayat is clean.
+  - Household registration does not automatically mean active participation.
+  - Waste collected does not automatically mean waste recycled.
+  - Waste delivered to a facility does not prove successful processing unless appropriate receipt or processing evidence is available.
+  - Financial feasibility cannot be established from a few weeks of operation alone.
+  - Environmental impact claims should be limited to what the collected evidence supports.
+
+
+12. PHASE 6.4 COMPLETION CRITERIA
+
+Phase 6.4 will be considered complete at the planning level when the project has:
+  - Defined baseline indicators.
+  - Established household participation and segregation measures.
+  - Defined waste collection and destination records.
+  - Created a fixed-location cleanliness monitoring method.
+  - Established operational and financial indicators.
+  - Assigned monitoring responsibilities.
+  - Defined review frequency and reporting requirements.
+  - Established a clear distinction between measured, estimated and unverified information.
+
+
+PHASE 6.4 — MONITORING FRAMEWORK DRAFTED
+
+Conclusion: The monitoring framework will allow Swachh Seva to assess whether the proposed pilot is improving household waste practices, community cleanliness and operational reliability. It will also help identify weaknesses before expansion to Siwalibari North, East and Middle Gram Panchayats.
+
+The next phase is 6.5 — Risk Management and Corrective Action, where we will consolidate the project's major risks, define early warning signs, assign responsibility and establish practical responses when things go wrong.
+
+
+################################################################################
+PHASE 6.5 — RISK MANAGEMENT AND CORRECTIVE ACTION
+################################################################################
+
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+Proposed pilot duration: 4–6 weeks
+Purpose: Identify potential problems before and during implementation, reduce their likelihood and impact, and establish clear corrective actions.
+
+Phase 6.5 builds on the risks identified in the earlier phases. It focuses on practical measures to protect workers and residents, maintain reliable waste collection, prevent unsafe waste handling, control financial exposure and ensure that the project does not expand before essential conditions are met.
+
+An important principle will guide the project:
+  If a critical safety, permission, waste-destination or financial condition is not satisfied, the affected operation must be paused until the problem is resolved.
+
+
+1. RISK MANAGEMENT APPROACH
+
+Swachh Seva will follow a continuous risk-management process:
+  1. Identify the potential risk.
+  2. Assess its likelihood and possible consequences.
+  3. Establish preventive measures.
+  4. Assign responsibility for monitoring it.
+  5. Define an early warning sign.
+  6. Take corrective action if the risk occurs.
+  7. Record the incident and review whether the corrective action worked.
+
+Risks will be reviewed daily for immediate operational and safety concerns, and weekly for broader project performance.
+
+
+2. RISK CLASSIFICATION
+
+Risk level | Meaning | Required response
+  - Critical | Could cause serious harm, legal problems or unsafe waste disposal | Stop the affected activity until resolved
+  - High | Could seriously disrupt operations or finances | Immediate corrective action and coordinator review
+  - Medium | Could reduce service quality or participation | Correct within an agreed period
+  - Low | Limited operational effect | Monitor and address during routine review
+
+
+3. RISK REGISTER AND MITIGATION PLAN
+
+The following register consolidates the main risks relevant to the Swachh Seva pilot.
+Format: Risk | Level | Preventive measure | Corrective action | Responsibility
+
+A. Permissions, land and institutional cooperation
+  - Permission for the proposed RRC site is not obtained | Critical | Confirm land ownership and obtain written permission before site preparation | Do not use the plot; identify another permitted site | Coordinator/project leadership
+  - Panchayat cooperation is delayed or limited | High | Approach the Mukhiya and relevant local representatives early | Reduce activities to those independently permitted; continue discussions | Project coordinator
+  - Local residents object to the RRC location | High | Explain the purpose, site arrangements and safeguards before use | Hold a community discussion and consider an alternative site | Coordinator/Panchayat
+  - Local sanitation support is unavailable | Medium | Consult the sanitation worker during planning | Adjust the operating plan and seek another suitable local contact | Coordinator
+
+B. Waste collection, transportation and processing
+  - Processing facility refuses incoming waste | Critical | Obtain confirmation of accepted categories, quantity and operating arrangements | Pause the affected collection stream until an approved destination is arranged | Coordinator
+  - Dry-waste buyer refuses certain materials | High | Confirm accepted grades and material specifications | Separate rejected materials and find another verified buyer or destination | RRC operator/coordinator
+  - No authorised destination for residual waste | Critical | Confirm a suitable disposal channel before launch | Stop collection of the affected stream until safe arrangements are confirmed | Coordinator
+  - Sanitary or special-care waste is mixed with ordinary waste | Critical | Train collectors and households in separation and safe handling | Isolate affected material safely and follow an approved handling procedure | Collectors/RRC operator
+  - Cargo vehicle becomes unavailable | High | Arrange a vehicle agreement and identify a backup option | Reschedule the affected transport operation or arrange approved replacement transport | Coordinator/driver
+  - Handcart-to-vehicle transfer is impractical | Medium | Test rendezvous points and route accessibility before launch | Change transfer locations or revise the route plan | Coordinator/driver
+  - Waste accumulates because dispatch is delayed | High | Establish maximum storage limits and regular dispatch schedules | Suspend intake of the affected stream if safe storage capacity is reached | RRC operator
+  - Waste is spilled during transportation | High | Use suitable containers, covers and loading procedures | Secure the area, clean the spill safely and record the incident | Driver/collectors
+
+C. Worker health and safety
+  - Workers handle hazardous or unknown materials | Critical | Train workers to recognise and avoid unsuitable materials | Stop handling, isolate the material and seek an appropriate authorised response | Coordinator/RRC operator
+  - Workers suffer cuts, infections or other injuries | High | Provide suitable gloves, footwear, clothing and safe-handling training | Provide appropriate first aid or medical assistance and record the incident | Coordinator
+  - Workers develop health problems due to poor hygiene | High | Provide handwashing facilities, cleaning arrangements and hygiene procedures | Improve facilities and revise work practices | Coordinator/RRC operator
+  - Vehicle or equipment causes an accident | Critical | Conduct routine vehicle and equipment checks | Stop using defective equipment and arrange repair or replacement | Driver/coordinator
+  - Workers are overloaded or fatigued | Medium | Distribute routes and workloads realistically | Adjust the workload, staffing or collection schedule | Coordinator
+
+  SAFETY RULE: Workers should not manually handle unknown chemicals, medical waste, sharp hazardous objects or other materials outside their training and approved procedures. PPE reduces exposure but does not make unsafe waste safe.
+
+D. Household participation and community relations
+  - Residents refuse to participate | Medium | Explain the benefits and provide demonstrations | Repeat awareness visits and collect feedback about concerns | Awareness team
+  - Households mix different waste categories | Medium | Provide simple multilingual instructions | Give household-level guidance and monitor improvement | Collectors/volunteers
+  - Residents expect payment for all collected waste | Medium | Explain the distinction between free collection and buy-back | Clarify the policy and correct misunderstandings | Coordinator
+  - Participation falls after initial enthusiasm | High | Maintain regular communication and recognition | Identify reasons for declining participation and revise engagement activities | Coordinator
+  - Disputes arise over incentives or recognition | Medium | Publish transparent eligibility criteria | Review records and provide a reasoned decision | Coordinator
+  - Residents complain about missed collection | High | Maintain clear schedules and visit records | Investigate the missed visit and arrange a corrective visit where feasible | Coordinator
+
+E. Buy-back and donation operations
+  - Buy-back rates change or become uneconomical | High | Review buyer offers and project costs before setting rates | Update rates with an effective date and communicate changes | Coordinator
+  - Household settlement is delayed | High | Maintain accurate accrued-value and settlement records | Explain the delay, verify available funds and establish a settlement plan | Coordinator
+  - Buy-back inventory is lost or misrecorded | High | Maintain material-wise weighing and stock records | Reconcile stock, investigate discrepancies and correct records | RRC operator/coordinator
+  - Donated items are damaged or unsuitable | Medium | Inspect items before acceptance | Reject or safely manage unsuitable items | RRC operator
+  - Donation recipients are not verified | High | Verify organisations and recipient requirements before distribution | Pause distribution until a suitable recipient is confirmed | Coordinator
+  - Donation inventory accumulates without demand | Medium | Accept items according to storage capacity and recipient demand | Pause new acceptance and arrange suitable distribution or return where possible | Coordinator
+
+F. Financial and administrative risks
+  - Funding is insufficient to meet monthly expenses | Critical | Secure operating funds before launch and monitor cash flow | Reduce or pause non-essential activities; do not compromise essential safety or obligations | Project leadership
+  - Actual costs exceed Phase 4 estimates | High | Record actual expenses and obtain quotations where possible | Revise the financial forecast and seek additional funding before expansion | Coordinator/project leadership
+  - Buy-back working capital is exhausted | High | Maintain a separate working-capital record | Pause new purchases until adequate funds are available; communicate clearly | Coordinator
+  - Financial records are incomplete | High | Maintain supporting bills, receipts and transaction records | Reconcile records and investigate missing entries | Coordinator
+  - Fraud, unauthorised payments or misuse of materials occurs | High | Separate duties where possible and maintain an audit trail | Investigate, document and take appropriate action | Project leadership
+  - Digital records are lost or inaccessible | High | Maintain regular backups and controlled access | Restore the latest backup and reconcile missing records | Coordinator
+
+
+4. PRIORITY RISKS THAT CAN PREVENT LAUNCH
+
+Not all risks should be handled in the same way. Some must be resolved before the pilot begins.
+
+Critical launch conditions (must be resolved):
+  1. Written permission for the RRC site.
+  2. Confirmed and appropriate destination for every waste stream.
+  3. Safe procedures for sanitary and special-care waste.
+  4. Suitable cargo vehicle and driver arrangement.
+  5. Trained workers and required PPE.
+  6. Adequate funds for essential operating costs.
+  7. Safe and workable waste-transfer and storage arrangements.
+
+If any critical condition is unmet: the relevant operation must not begin. If no safe alternative exists for the overall collection system, the pilot launch must be postponed.
+
+Buy-back and donation activities can be introduced later than ordinary collection if their separate buyer, recipient, working-capital or storage arrangements are not ready. However, ordinary collection itself must not start until its own waste destinations and safe handling arrangements are confirmed.
+
+
+5. EARLY WARNING SIGNS AND RESPONSE TRIGGERS
+
+The coordinator should not wait until a problem becomes serious. The following warning signs should trigger a review.
+
+Early warning sign | Required response
+  - Processing facility refuses or delays a delivery | Contact the facility, check alternative arrangements and pause the affected stream if needed
+  - Waste storage approaches safe capacity | Arrange dispatch or temporarily stop accepting that stream
+  - Repeated missed household visits | Review route length, staffing, vehicle availability and scheduling
+  - Increasing household complaints | Identify recurring causes and prepare a corrective plan
+  - Segregation remains poor after repeated guidance | Conduct targeted demonstrations and reassess instructions
+  - Vehicle breakdowns occur repeatedly | Review vehicle suitability and backup arrangements
+  - Actual monthly expenses exceed the budget | Update cash-flow projections and review operating scope
+  - Buy-back settlement remains unpaid beyond the agreed period | Reconcile household accounts and communicate a settlement plan
+  - Worker injury or unsafe exposure occurs | Stop the affected task, provide appropriate assistance and investigate before restarting
+  - Digital records repeatedly fail to save | Switch to the approved backup register and investigate the technical problem
+
+
+6. INCIDENT REPORTING AND ESCALATION PROCEDURE
+
+Every significant incident should be recorded, even if it is resolved quickly.
+
+Incident reporting sequence
+  1. Incident or warning sign identified — by worker, resident, volunteer or coordinator.
+  2. Immediate action — protect people, secure materials and stop unsafe activity.
+  3. Report to project coordinator — record date, location, people involved and initial facts.
+  4. Investigate and assign corrective action — identify the cause, responsible person and deadline.
+  5. Verify resolution before closure — confirm that the action worked and record the outcome.
+
+For serious injury, fire, hazardous exposure or other emergencies, immediate safety and appropriate emergency assistance take priority over routine reporting.
+
+Minimum incident record
+Each incident record should contain:
+  - Incident ID.
+  - Date and time.
+  - Location.
+  - Type and description of incident.
+  - People or operations affected.
+  - Immediate action taken.
+  - Root cause, where established.
+  - Corrective action required.
+  - Person responsible.
+  - Target completion date.
+  - Verification and closure date.
+
+The coordinator should maintain the incident register and report critical incidents to project leadership immediately.
+
+
+7. CORRECTIVE ACTION AND CONTINUOUS IMPROVEMENT
+
+Corrective action should address the underlying cause rather than only the visible problem.
+
+Problem | Weak response | Better corrective response
+  - Repeated missed collections | Ask workers to work faster | Review route size, travel time and staffing
+  - Poor segregation | Blame households | Repeat demonstrations and simplify instructions
+  - Waste accumulating at RRC | Continue collecting more waste | Fix dispatch delays or reduce intake until safe capacity is restored
+  - Buy-back losses | Increase purchase rates | Review buyer prices, material quality and transport costs
+  - Vehicle breakdown | Repair repeatedly without review | Assess vehicle suitability and backup arrangements
+  - Missing records | Reconstruct figures from memory | Reconcile available evidence and improve record procedures
+
+Corrective actions should be reviewed during the weekly project meeting. Unresolved high-risk issues should remain open in the register until evidence shows that they have been addressed.
+
+
+8. RISK MONITORING RESPONSIBILITIES
+
+Person/team | Main risk-management responsibility
+  - Project coordinator | Maintain the risk register, monitor complaints, review finances and assign corrective actions
+  - Collectors | Follow safe collection procedures, report unsafe materials and record missed visits
+  - Driver | Conduct vehicle checks, follow safe transport procedures and report breakdowns
+  - RRC operator | Monitor storage capacity, sorting safety, inventory and dispatch
+  - RRC trainee | Follow instructions and report unsafe conditions
+  - Anganwadi workers and youth volunteers | Report community concerns and support awareness activities
+  - Project leadership | Resolve major funding, permission, institutional and escalation issues
+
+
+9. RISK REVIEW SCHEDULE
+
+Frequency | Review activity
+  - Daily | Worker safety, vehicle condition, waste storage, missed collections and incidents
+  - Weekly | Household complaints, segregation, facility coordination, inventory and unresolved risks
+  - Monthly | Actual expenses, funding availability, buy-back settlements and financial exposure
+  - End of pilot | Review all major risks, corrective actions, remaining weaknesses and scale-up conditions
+
+
+10. PHASE 6.5 COMPLETION CRITERIA
+
+Phase 6.5 is complete at the planning level when:
+  - Major operational, environmental, financial, social and institutional risks have been identified.
+  - Risks have been prioritised according to severity.
+  - Preventive and corrective measures have been assigned.
+  - Responsibilities for monitoring and escalation have been defined.
+  - Critical launch conditions have been separated from risks that can be managed during the pilot.
+  - An incident-reporting and corrective-action procedure has been established.
+  - A regular risk-review schedule has been defined.
+
+
+PHASE 6.5 — RISK FRAMEWORK DRAFTED
+
+Conclusion
+The risk-management framework is designed to prevent Swachh Seva from prioritising collection volume or expansion over safety, environmental responsibility and financial discipline. It establishes clear responses to operational failures and ensures that unresolved critical risks can stop the affected activity before they cause greater harm.
+
+The project should treat risk management as a continuous responsibility throughout the pilot, not as a document prepared only for submission.
+
+Next: Phase 6.6 — Evaluation, Scale-up and Final Documentation
+This final phase will bring the project together by evaluating the proposed pilot, defining the conditions for expansion to the other three Gram Panchayats, documenting limitations and preparing the final consolidated proposal.
+
+
+################################################################################
+PHASE 6.6 — EVALUATION, SCALE-UP AND FINAL DOCUMENTATION
+################################################################################
+
+Final project phase
+Pilot location: Siwalibari South Gram Panchayat, Nirsa Block, Dhanbad, Jharkhand
+Proposed pilot coverage: 100–150 households
+Proposed pilot duration: 4–6 weeks
+Long-term expansion area: Siwalibari North, South, East and Middle Gram Panchayats
+
+Phase 6.6 is the final phase of the Swachh Seva project. It brings together the work completed in Phases 1–6.5 and establishes how the project will evaluate its pilot, decide whether expansion is justified and present the complete proposal.
+
+The central principle is:
+  Swachh Seva should expand only when the pilot demonstrates that its operating model is practical, safe, financially supportable and beneficial to the community.
+
+
+1. OBJECTIVES
+
+This phase has five main objectives:
+  1. Evaluate the performance of the Siwalibari South pilot.
+  2. Identify the project's achievements, weaknesses and limitations.
+  3. Establish clear conditions for expansion to the other three Gram Panchayats.
+  4. Develop a phased expansion strategy.
+  5. Consolidate the research, solution design, financial model, prototype and implementation plans into a final project document.
+
+
+2. PILOT EVALUATION FRAMEWORK
+
+The pilot should be evaluated across six dimensions.
+
+Evaluation area | What will be evaluated? | Evidence required
+  - Community participation | Household enrolment, active participation and segregation | Registration and household assessment records
+  - Operational performance | Collection reliability, routes, staffing and transportation | Daily collection and attendance records
+  - Waste management | Actual waste quantities and destination of each stream | Weighing, dispatch and receiving records
+  - Environmental improvement | Changes in dumping, accumulation and burning | Baseline and final observations, photographs
+  - Financial performance | Actual expenditure, revenue and funding requirements | Bills, receipts and financial registers
+  - Institutional sustainability | Panchayat cooperation, facility arrangements and local participation | Permissions, agreements and stakeholder feedback
+
+Evaluation must compare actual results with the baseline and targets established in Phase 6.4.
+
+Suggested evaluation scorecard
+The project can use a simple three-level assessment:
+  - Satisfactory: The pilot meets its agreed targets and operating conditions.
+  - Needs improvement: The model works partially, but some problems require correction.
+  - Unsatisfactory: Critical conditions are not met or the model cannot operate safely and reliably.
+
+This assessment should be supported by evidence rather than personal impressions alone.
+
+
+3. PILOT EVALUATION AND DECISION-MAKING
+
+At the end of the proposed 4–6 week pilot, the project team should prepare an evaluation report.
+
+The report should answer these questions:
+
+Community
+  - How many households enrolled?
+  - How many remained active?
+  - Did residents begin separating waste?
+  - What prevented some households from participating?
+
+Operations
+  - Were the collection routes practical?
+  - Was the alternate-day schedule manageable?
+  - Were handcarts and the cargo vehicle sufficient?
+  - Were workers able to complete their responsibilities safely?
+
+Waste management
+  - How much waste was actually collected?
+  - How much reached the processing facility?
+  - How much dry waste was recovered and sold?
+  - Were residual, sanitary and special-care streams handled through appropriate channels?
+
+Finance
+  - What was the actual monthly operating expenditure?
+  - How much revenue was generated?
+  - How much funding was required?
+  - Were the Phase 4 estimates reasonably close to actual costs?
+
+Community impact
+  - Did monitored dumping locations improve?
+  - Were there fewer observed incidents of waste burning?
+  - Did residents report greater convenience or satisfaction?
+  - Did complaints reduce or increase?
+
+The evaluation must also record failures. A pilot report that only lists achievements will not provide a reliable basis for expansion.
+
+
+4. EXPANSION STRATEGY
+
+The long-term objective is to serve four Gram Panchayats:
+  - Siwalibari South
+  - Siwalibari North
+  - Siwalibari East
+  - Siwalibari Middle
+
+However, the project should not introduce all four areas simultaneously.
+
+Proposed phased expansion
+  1. Stage 1 — Siwalibari South (first pilot)
+     Begin with the proposed 100–150 households. Test collection, segregation, transportation, waste destinations, staffing, community participation and financial performance.
+
+  2. Stage 2 — Stabilisation
+     Correct problems identified during the first pilot. Confirm operating costs, staffing requirements, routes, facilities and institutional cooperation.
+
+  3. Stage 3 — Siwalibari North
+     Expand only after the first pilot meets the agreed safety and operational conditions. North is also the proposed location for the common Resource Recovery Centre, subject to land permission and feasibility.
+
+  4. Stage 4 — Siwalibari East and Middle
+     Add the remaining Gram Panchayats in manageable stages, adjusting routes and resources according to actual household coverage and waste generation.
+
+The proposed Resource Recovery Centre in Siwalibari North would serve the four-GP cluster if its location, permissions, capacity and logistics are confirmed. Wet waste should continue to go directly to its confirmed organic processing destination rather than being routinely stored at the RRC.
+
+
+5. CONDITIONS FOR EXPANSION
+
+Expansion should be conditional, not automatic.
+
+Requirement | Condition before expansion
+  - Pilot performance | Collection and service delivery are sufficiently reliable
+  - Household participation | Participation is stable and segregation is improving
+  - Waste destinations | Every waste stream has a confirmed appropriate destination
+  - RRC | Site permission, infrastructure and capacity are confirmed
+  - Transport | Vehicle and handcart arrangements can support additional routes
+  - Staffing | Additional workload can be handled by trained personnel
+  - Finance | Additional operating funds and working capital are available
+  - Community support | Local representatives and residents are willing to cooperate
+  - Safety | No unresolved critical safety issue remains
+  - Records | Reliable operating and financial records are available
+
+If the pilot is partly successful, the appropriate response may be to extend or redesign the pilot rather than immediately expand.
+
+
+6. SCALING THE OPERATIONAL MODEL
+
+Expansion will require adjustments in several areas.
+
+A. Household coverage and collection routes
+The number of households in each Gram Panchayat must be established through reliable local records or a household enumeration exercise.
+
+Routes should be planned according to:
+  - Household distribution.
+  - Lane accessibility.
+  - Daily waste volume.
+  - Distance to transfer points.
+  - Vehicle access.
+  - Available collection staff.
+
+The initial three-collector arrangement should be reviewed against actual workload before adding more households.
+
+B. Resource Recovery Centre capacity
+Before expansion, the project should assess:
+  - Available storage capacity.
+  - Sorting and handling space.
+  - Material dispatch frequency.
+  - Number of workers required.
+  - Electricity, water and security arrangements.
+  - Safe storage and fire-prevention measures.
+
+The RRC should not become a new dumping site. Material should move through the facility according to a planned sorting and dispatch schedule.
+
+C. Financial expansion
+Phase 4's financial model should be revised using pilot evidence.
+
+The project should calculate:
+  - Additional collection and transportation expenses.
+  - Additional staff requirements.
+  - Additional equipment and handcart requirements.
+  - RRC operating costs.
+  - Additional buy-back working capital.
+  - Expected revenue under verified buyer arrangements.
+  - Additional funding required for each new Gram Panchayat.
+
+The original financial assumptions should not simply be multiplied by the number of Gram Panchayats. Household density, distance, waste volume and route efficiency may differ between locations.
+
+
+7. LONG-TERM SUSTAINABILITY
+
+Swachh Seva should develop a funding model that does not depend indefinitely on a single source.
+
+Potential sources include:
+  1. Panchayat and government support: Financial or logistical support subject to eligibility, approval and applicable arrangements.
+  2. Recycling revenue: Revenue from the sale of accepted dry recyclable materials.
+  3. CSR support: Corporate social responsibility funding for equipment, infrastructure, awareness or operating support.
+  4. Government schemes: Relevant sanitation and waste-management programmes, subject to eligibility and approval.
+  5. Community partnerships: Support from local institutions, youth clubs and other organisations.
+
+Recycling revenue should be treated as supplementary income rather than assumed to cover the entire operating cost. Phase 4 already indicates a substantial funding gap under the proposed base scenario.
+
+
+8. FINAL PROJECT DOCUMENTATION
+
+The final Swachh Seva proposal should consolidate the complete six-phase development process.
+
+Phase | Main content | Documentation status
+  - 1. Problem Identification | Local waste-management problem, observations, causes and consequences | Completed
+  - 2. Research and Analysis | Geographic context, local assessment, existing practices and evidence gaps | Completed
+  - 3. Solution Design | Operating model, collection, RRC, staffing, buy-back, donations and digital workflows | Completed
+  - 4. Financial Feasibility | CAPEX, OPEX, revenue, funding gap, assumptions and audit history | Completed provisionally
+  - 5. Digital Platform / Prototype | Product design, workflows, prototype, testing and limitations | Completed for sequencing
+  - 6. Pilot and Impact Plan | Readiness, engagement, implementation, monitoring, risks and evaluation | Final phase in progress
+
+Recommended final proposal structure
+  1. Executive Summary
+  2. Introduction and Project Background
+  3. Problem Identification
+  4. Geographic and Community Assessment
+  5. Research Findings and Existing Waste-Management Conditions
+  6. Proposed Swachh Seva Solution
+  7. Operational and Institutional Structure
+  8. Digital Platform and Prototype
+  9. Financial Feasibility and Funding Strategy
+  10. Pilot Readiness and Community Engagement
+  11. Pilot Implementation Plan
+  12. Monitoring and Impact Measurement
+  13. Risk Management and Corrective Action
+  14. Evaluation and Expansion Strategy
+  15. Limitations, Assumptions and Future Requirements
+  16. Conclusion
+  17. Annexures and Supporting Evidence
+
+The final proposal should include the relevant photographs, geographic information, financial tables, prototype screenshots, operational schedules, risk register and source references.
+
+
+9. EVIDENCE AND DOCUMENTATION STANDARDS
+
+To maintain credibility, the final document should distinguish four types of information:
+
+Type | Meaning | Example
+  - Verified fact | Supported by reliable evidence | Confirmed administrative information
+  - Local observation | Personally observed or reported by local sources | Waste accumulation in identified locations
+  - Planning assumption | Used to prepare the proposed model | 100–150 pilot households
+  - Future requirement | Still needs approval or verification | RRC land permission and facility agreements
+
+The proposal must not claim that the pilot has been completed, that funding has been secured, or that local institutions have formally agreed unless supporting evidence exists.
+
+
+10. FINAL PROJECT LIMITATIONS
+
+The final submission should transparently acknowledge:
+  - Actual household and shop counts remain to be confirmed.
+  - The proposed RRC land has not been formally secured.
+  - Processing-facility acceptance and operating capacity need confirmation.
+  - Waste destinations for all categories must be established.
+  - Financial assumptions require field validation and actual quotations.
+  - The proposed pilot has not yet been conducted.
+  - The digital prototype is not a fully deployed production platform.
+  - Long-term environmental and financial impact cannot be demonstrated before implementation and monitoring.
+
+These limitations do not invalidate the proposal. They identify the work required before a responsible launch.
+
+
+11. FINAL SUCCESS CRITERIA
+
+Swachh Seva should be considered ready for wider implementation only when:
+  - The pilot demonstrates workable collection and transportation.
+  - Households show sustained participation and improved segregation.
+  - All waste streams have safe and appropriate destinations.
+  - The RRC can operate with the necessary permissions and capacity.
+  - Actual financial requirements are understood and supportable.
+  - The project has trained staff and clear institutional responsibilities.
+  - Monitoring records demonstrate measurable improvement.
+  - Critical risks have been addressed.
+
+PHASE 6.6 — FRAMEWORK DRAFTED
+
+
+12. FINAL PROJECT COMPLETION STATUS
+
+Based on the work completed so far, the overall project can be described as follows:
+
+Project component | Status
+  - Problem identification | Completed
+  - Research and analysis | Completed
+  - Solution design | Completed
+  - Financial feasibility | Provisional
+  - Digital platform and prototype | Completed for sequencing
+  - Pilot and impact plan | Final documentation pending
+  - Actual pilot implementation | Not yet conducted
+
+What remains to close Phase 6.6
+There are three final tasks:
+  1. Finalise the pilot evaluation and scale-up decision framework.
+  2. Prepare the consolidated final proposal using the completed six-phase documentation.
+  3. Prepare a final evidence and deliverables register, identifying which supporting files, photographs, prototype screenshots and financial documents must accompany the submission.
+
+Recommendation: We should now move from planning individual sections to consolidating the complete Swachh Seva proposal. Before producing the final master document, we should check the existing Phase 1–6.5 source documents and eliminate duplication, inconsistencies and unsupported claims. This will make the final submission read as one coherent project rather than six separate reports.
+
+================================================================================
+END OF DOCUMENT
+================================================================================

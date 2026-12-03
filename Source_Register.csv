@@ -1,0 +1,14 @@
+﻿Path / source,Evidence type,Used for,Status / limitation
+01_Problem_Identification/Problem_Statement.md,Repository summary,Problem framing and evidence boundary,Project-reported; non-representative
+02_Research_and_Analysis/Research_Report/Phase1_and_Phase2_Supporting_Document.pdf,Supplied phase document,Problem identification and early research,Exploratory; no representative survey
+03_Solution_Design/Final_Solution_Design.pdf,Supplied Phase 3 design,Approved operational model,Proposed; pre-launch conditions pending
+04_Financial_Feasibility/Final_Financial_Model.xlsx,Corrected Phase 4 workbook,"CAPEX, OPEX, cash flow and scenarios",Model assumptions; not local quotes
+04_Financial_Feasibility/Validation_Report/Validation_Report.md,Supplied validation report,Formula and reconciliation checks,"Internal consistency, not field verification"
+04_Financial_Feasibility/Audit_Records/Independent_Audit_Report.md,Supplied audit report,Audit observations,Use with limitations and later correction records
+06_Digital_Platform/Prototype_Source,"Supplied HTML/CSS/JavaScript, README and test guide",Four role demonstration workflows,Local browser prototype; fictional data
+06_Digital_Platform/Screenshots,Captured prototype screenshots,Actual local prototype views,Sample records are fictional
+07_Pilot_and_Impact/Phase6_Consolidated_Plan.txt,Supplied Phase 6 plan,"Proposed pilot, monitoring and safeguards",Plan only; no achieved results
+08_Project_Development_History/Project_Development_Timeline.pdf,Phase-order timeline,Six-phase progression,No unsupported dates assigned
+09_Final_Submission/Swachh_Seva_Final_Proposal.pdf,Generated final proposal,Consolidated submission narrative,Pre-launch proposal; photo placeholders
+05_Field_Evidence/,"Photo guide, placement map, checklist and caption template",Future evidence collection,No original field photographs supplied
+External: IndiaCode Solid Waste Management Rules 2016,Official legislation portal,General source-segregation and no-burning context,Confirm local authority directions

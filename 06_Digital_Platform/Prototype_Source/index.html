@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#176b45">
+  <title>SWACHH SEVA — Community Operations Prototype</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Swachh Seva home">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span><strong>SWACHH SEVA</strong><small>Community operations prototype</small></span>
+      </a>
+      <div class="topbar-right">
+        <span class="demo-pill"><span class="pulse"></span> DEMO DATA · NOT LIVE OPERATIONS</span>
+        <label class="role-control">Workspace
+          <select id="roleSwitcher" aria-label="Switch workspace">
+            <option value="citizen">Citizen</option>
+            <option value="collector">Collector</option>
+            <option value="rrc">RRC operator</option>
+            <option value="coordinator">Coordinator</option>
+          </select>
+        </label>
+      </div>
+    </header>
+    <div class="mobile-nav-wrap"><nav id="mobileNav" class="mobile-nav" aria-label="Workspace navigation"></nav></div>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-label" id="workspaceLabel">CITIZEN WORKSPACE</div>
+        <nav id="sideNav" class="side-nav" aria-label="Main navigation"></nav>
+        <div class="sidebar-bottom">
+          <div class="demo-profile"><div class="avatar">SS</div><div><strong>Demo session</strong><small>Local browser data</small></div></div>
+          <button type="button" class="text-button" id="resetDemo">Reset demo data</button>
+        </div>
+      </aside>
+      <main id="mainContent" class="main-content" tabindex="-1"></main>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <footer class="footer">Fictional demonstration records · No real household, collection, payment, recycling, partner, or facility is represented.</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+Interactive demo source copied from the supplied project prototype. Relative asset paths are preserved for same-origin GitHub Pages hosting. Fictional data only.
